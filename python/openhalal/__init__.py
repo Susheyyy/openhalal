@@ -185,16 +185,28 @@ def _scan(text: str, additives: list[str]) -> list[Reason]:
     codes = " ".join(a.replace("en:", "").replace("fr:", "") for a in additives)
     target = f"{text} {normalize(codes)}"
 
-    reasons: list[Reason] = []
-    seen = set()
+    matches = []
     for rid, level, rx, expl in _RULES:
         for m in rx.finditer(target):
             word = m.group(0).strip()
             for mk, shown in _MARKERS:
                 word = mk.sub(shown, word)
-            if (level, word) not in seen:
-                seen.add((level, word))
-                reasons.append(Reason(level, word, rid, expl))
+            matches.append((m.start(), m.end(), Reason(level, word, rid, expl)))
+
+    # Resolve containment within this reading before merging repeated words in rule order.
+    furthest = {}
+    keep = set()
+    for start, end, reason in sorted(matches, key=lambda item: (item[0], -item[1])):
+        if end > furthest.get(reason.level, -1):
+            furthest[reason.level] = end
+            keep.add((reason.level, reason.found))
+
+    reasons = []
+    for _, _, reason in matches:
+        key = (reason.level, reason.found)
+        if key in keep:
+            keep.remove(key)
+            reasons.append(reason)
     return reasons
 
 
@@ -202,17 +214,7 @@ def _tidy(reasons: list[Reason]) -> list[Reason]:
     # "pork gelatin" found as haram: drop the plain "gelatin" doubt.
     if any(r.level == "haram" and _GELATIN_WORD.search(r.found) for r in reasons):
         reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "gelatin")]
-    # "porc" inside "gelatine de porc": keep only the most precise mention.
-    # One substring test per reason against the joined longer findings of the same level, so a list with
-    # thousands of findings is not quadratic in Python code.
-    longer: dict = {}
-    keep = set()
-    for r in sorted(reasons, key=lambda x: -len(x.found)):
-        bucket = longer.setdefault(r.level, {})
-        if not any(r.found in joined for n, joined in bucket.items() if n > len(r.found)):
-            keep.add(id(r))
-        bucket[len(r.found)] = bucket.get(len(r.found), "") + "\x00" + r.found
-    return [r for r in reasons if id(r) in keep]
+    return reasons
 
 
 def _named_codes(ingredients: str) -> set:

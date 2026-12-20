@@ -101,18 +101,29 @@
       const codes = additives.map((a) => a.replace('en:', '').replace('fr:', '')).join(' ');
       const target = `${text} ${normalize(codes)}`;
 
-      const reasons = [];
-      const seen = new Set();
+      const matches = [];
       for (const r of rules) {
         for (const m of target.matchAll(r.rx)) {
           let found = m[0].trim();
           for (const [mk, shown] of MARKERS) found = found.replace(mk, shown);
-          const key = r.level + ':' + found;
-          if (!seen.has(key)) {
-            seen.add(key);
-            reasons.push({ level: r.level, found, rule: r.id, explanation: r.explanation });
-          }
+          const reason = { level: r.level, found, rule: r.id, explanation: r.explanation };
+          matches.push({ start: m.index, end: m.index + m[0].length, reason });
         }
+      }
+
+      // Resolve containment within this reading before merging repeated words in rule order.
+      const furthest = new Map();
+      const keep = new Set();
+      for (const { start, end, reason } of [...matches].sort((a, b) => a.start - b.start || b.end - a.end)) {
+        if (end > (furthest.get(reason.level) ?? -1)) {
+          furthest.set(reason.level, end);
+          keep.add(reason.level + ':' + reason.found);
+        }
+      }
+
+      const reasons = [];
+      for (const { reason } of matches) {
+        if (keep.delete(reason.level + ':' + reason.found)) reasons.push(reason);
       }
       return reasons;
     }
@@ -122,8 +133,7 @@
       if (reasons.some((r) => r.level === 'haram' && GELATIN_WORD.test(r.found))) {
         reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'gelatin'));
       }
-      // "porc" inside "gelatine de porc": keep only the most precise mention.
-      return reasons.filter((r) => !reasons.some((o) => o !== r && o.level === r.level && o.found.length > r.found.length && o.found.includes(r.found)));
+      return reasons;
     }
 
     // An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
