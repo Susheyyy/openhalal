@@ -1,11 +1,25 @@
 # Changelog
 
-## Unreleased
+## 0.4.3
 
+- The README shows how to check a product by its Open Food Facts barcode in Python and JavaScript, thanks to @suprio-dev (#139).
+- German *ganzen* (whole: *aus dem ganzen Korn*, *ganzen Mandeln*, *im Ganzen*, *beim Ganzen*) is no longer read as Dutch *ganzen* (geese); Dutch geese stay meat (doubtful), thanks to @Harini-S-19 (#141).
+- More German and Austrian fruit spirits are alcoholic drinks: fruit brandies and *Geist* (*Zwetschkenbrand*, *Birnbrand*, *Vogelbeerbrand*, *Edelbrand*, *Marillen-Brand*, *Williams-Christ-Brand*, *Marillenbrandfüllung*, *Aprikosengeist*, *Sanddorngeist*), *Spirituose*, *Inländerrum*, fruit *Wasser* (*Mirabellenwasser*, *Chriesiwasser*) and *Sliwowitz*; *Marillenbrandaroma* and *Kirschbrandaromen* are alcohol flavourings (doubtful). *Brandteig*, *Branntweinessig*, *Mineralwasser* and *begeistert* stay clean (follow-up to #134).
+- German fruit brandies and grain spirits (*Marillenbrand*, *Pflaumenbrand*, *Kornbrand*, *Weizenfeindestillat*, *Getreidedestillat*, *Doppelkorn*…) are alcoholic drinks; *Brandteig*, *Branntweinessig* and aromatic distillates stay clean, and *aus dem vollen Weizenkorn* (whole wheat grain) is not read as a spirit (issue #80), thanks to @garima72 (#134).
+- Dutch wine compounds (*wijnextract*, *wijnpoeder*, *wijnreductie*, *wijnmarinade*, *wijnalcohol*) are found as wine; *wijnazijn*, *wijnsteenzuur*, vine leaves, grapes and other wine look-alikes stay clean (issue #79), thanks to @lakshyajain-dev (#132).
+- Spanish *ginebra* (gin) and *Oporto* (port wine) are alcoholic drinks and Mexican *grenetina* is gelatin; *fabricado en Oporto* or *en Ginebra* (place of manufacture) stays clean (issue #84), thanks to @CoderSoham345 (#123).
+- French biscuits *fourrés à la crème de cacao* have a cocoa cream filling, not the liqueur; *crème de cacao* alone and biscuits soaked or flavoured with it (*imbibés*, *arrosés*, *parfumés*) stay haram (issue #91), thanks to @lakshyajain-dev (#121).
+- Bengali: pork, pork gelatin, alcoholic drinks and alcohol are found, thanks to @saptarsijana8 (#124).
+- Hindi (Devanagari): pork, pork gelatin, alcoholic drinks, alcohol and animal fat are found (issue #44), thanks to @AdityaxDeore (#133).
+- French *alcool viticole* and *alcool vinique* (wine alcohol) are haram, thanks to @sakcham-goyal (#131).
+- Spanish, Portuguese and Italian ham and bacon flavourings (*aroma de jamón*, *aroma de presunto*, *aroma di prosciutto*…) are pork flavourings (doubtful), thanks to @lakshyajain-dev (#125).
+- Dutch *runderspek* and *lamsspek* (beef and lamb bacon) are meat, not pork (issue #101), thanks to @mahammedyusuf-ai (#109).
+- Arabic: لا يوجد (there is no) is a negation, and only a subject or an unconditional adverb may stand between يحتوي and على, so إلا، سوى (only, except) keep the item (issue #89), thanks to @assemsabry (#108).
 - E471/E472 labelled as palm, sunflower, soy, rapeseed or vegetable-oil origin is recognised as plant origin (also in Arabic, من أصل نباتي); a mixed or animal origin stays doubtful, thanks to @sakcham-goyal (#118).
 - Turkish pork and alcohol disclaimers (Alkol, domuz yağı ve türevleri katılmamıştır; hiçbir domuz ürünü içermez) are read as negations, while pork listed before an alcohol disclaimer stays haram, thanks to @hunkyukang (#119).
 - Arabic glycerin (جليسرين، غليسرين) is doubtful and plant glycerin (جلسرين نباتي) stays clean, thanks to @hunkyukang (#116).
-- Italian *ciccioli* and *cicciolata* (pork cracklings) are pork; *ciccioli d'oca* (goose) is meat, so doubtful, and *oca*/*oche* now count as meat (issue #85).
+- Italian *ciccioli* and *cicciolata* (pork cracklings) are pork; *ciccioli d'oca* (goose) is meat, so doubtful, and *oca*/*oche* now count as meat (issue #85), thanks to @lakshyajain-dev (#120).
+- Spanish, Portuguese and Italian ham and bacon flavourings (*aroma de jamón*, *tempero sabor bacon*, *aroma di prosciutto*) are doubtful like the English and French ones, no longer haram; *jamón serrano* and *bacon* alone stay haram (issue #86).
 - Arabic glycerin (جليسرين، غليسرين، جلسرين) is now doubtful unless labelled as plant-derived (issue #115).
 - Persian brewed and steeped tea (دم کرده، دمنوش) is no longer read as blood (#111); goose, rabbit, quail, guinea fowl, pheasant, venison and their Dutch names count as meat (#112); US cheese "cultures, enzymes" lists are doubtful like rennet (#113), thanks to @akshj17.
 - Persian and Pashto blood (خون، وینه) followed by an Arabic comma was missed; fixed.

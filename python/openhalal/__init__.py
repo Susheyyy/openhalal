@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 __all__ = ["check", "normalize", "Reason", "Result", "RULES", "VERDICTS"]
-__version__ = "0.4.2"
+__version__ = "0.4.3"
 
 VERDICTS = ("halal_certified", "no_forbidden", "doubtful", "haram", "unknown")
 
@@ -57,7 +57,7 @@ _BLANK = re.compile(r"[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u20
 _MARKERS = [(re.compile(r"^arome_(?:alcool|viande)_(\w+)$"), r"\1 flavouring"), (re.compile(r"^levure_biere$"), "brewer's yeast"),
             (re.compile(r"^(root|birch|ginger)_beer$"), r"\1 beer"), (re.compile(r"^(malz|ingwer|gember)_bier$"), r"\1bier")]
 _LABELS = set(RULES["halal_labels"])
-_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন")
+_GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न")
 # An emulsifier the ingredient list itself names (E471, E 472e, INS 471, or "mono- and diglycerides" for E471)
 # is judged from the list, where the label may say it is of plant origin. The Open Food Facts additive and
 # ingredient tags with the same code would otherwise flag it again, so they are not added. The JavaScript
@@ -214,6 +214,9 @@ def _tidy(reasons: list[Reason]) -> list[Reason]:
     # "pork gelatin" found as haram: drop the plain "gelatin" doubt.
     if any(r.level == "haram" and _GELATIN_WORD.search(r.found) for r in reasons):
         reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "gelatin")]
+    # A pork collagen casing is already classified by its specific haram rule.
+    if any(r.level == "haram" and r.rule == "pork-collagen-casing" for r in reasons):
+        reasons = [r for r in reasons if not (r.level == "doubtful" and r.rule == "collagen")]
     return reasons
 
 

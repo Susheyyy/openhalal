@@ -6,7 +6,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const VERDICTS = ['halal_certified', 'no_forbidden', 'doubtful', 'haram', 'unknown'];
-  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন/;
+  const GELATIN_WORD = /gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न/;
   // An empty list is one made only of these characters: whitespace for Python str.strip() and for JavaScript
   // trim() alike, plus the invisible characters below. The Python engine uses the same class.
   const BLANK = /[\s\x1c-\x1f\x85\u00ad\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g;
@@ -132,6 +132,10 @@
       // "pork gelatin" found as haram: drop the plain "gelatin" doubt.
       if (reasons.some((r) => r.level === 'haram' && GELATIN_WORD.test(r.found))) {
         reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'gelatin'));
+      }
+      // A pork collagen casing is one precise haram finding, not a second collagen doubt.
+      if (reasons.some((r) => r.level === 'haram' && r.rule === 'pork-collagen-casing' && r.found.includes('collagen') && r.found.includes('casing'))) {
+        reasons = reasons.filter((r) => !(r.level === 'doubtful' && r.rule === 'collagen'));
       }
       return reasons;
     }
