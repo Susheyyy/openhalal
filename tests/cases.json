@@ -1,5 +1,26 @@
 [
  {
+  "name": "Independent ham is not part of champagne",
+  "ingredients": "ham, champagne",
+  "expect": "haram",
+  "found": ["ham", "champagne"],
+  "rules": ["pork", "alcoholic-drink"]
+ },
+ {
+  "name": "Pork inside pork gelatin is covered by the longer match",
+  "ingredients": "pork gelatin",
+  "expect": "haram",
+  "found": ["pork gelatin"],
+  "rules": ["pork-gelatin"]
+ },
+ {
+  "name": "Pork listed separately after pork gelatin remains visible",
+  "ingredients": "pork gelatin, pork",
+  "expect": "haram",
+  "found": ["pork gelatin", "pork"],
+  "rules": ["pork-gelatin", "pork"]
+ },
+ {
   "name": "FR real product: gummy sweets with gelatin",
   "ingredients": "Sucre, sirop de glucose, gélatine, acidifiant : acide citrique, arôme, concentrés de fruits et de plantes : citron, carthame, sirop de sucre inverti.",
   "additives": [
