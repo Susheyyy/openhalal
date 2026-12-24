@@ -23,6 +23,22 @@ OpenHalal reports facts found on the label and classifies them the way most scho
 | `meat-flavouring` | doubtful | Usually made without meat, but it can contain meat extract. |
 | Halal label | halal certified | Only a certification label makes OpenHalal say halal, and only if nothing forbidden is on the list. |
 
+### Fatty-acid additive specifications
+
+[Regulation (EC) No 1333/2008, Annex II](https://eur-lex.europa.eu/eli/reg/2008/1333/oj) lists the authorised additive codes. The specifications in [Regulation (EU) No 231/2012](https://eur-lex.europa.eu/eli/reg/2012/231/oj) describe fatty acids or fats without restricting their origin to plants:
+
+| Code | Specification wording |
+|---|---|
+| E432 | “edible commercial lauric acid” |
+| E433 | “edible commercial oleic acid” |
+| E434 | “edible commercial palmitic acid” |
+| E435 | “edible commercial stearic acid” |
+| E436 | “edible commercial stearic acid” |
+| E470a | “salts of fatty acids occurring in food oils and fats”, obtained “either from edible fats and oils or from distilled food fatty acids” |
+| E470b | “salts of fatty acids occurring in foods oils and fats”, obtained “either from edible fats and oils or from distilled food fatty acids” |
+
+These specifications do not establish the origin of a particular batch; they leave the source unstated, so these labels are treated as doubtful. E478 is not listed in the Annex to Regulation (EU) No 231/2012 and is therefore not included without an EU specification line supporting it.
+
 ## Wanted: review by scholars and certifiers
 
 If you belong to a halal certification body, a fatwa council or are a qualified scholar, a review of this table is the most valuable contribution to the project. Open an issue or a pull request; differing positions will be documented, not erased.

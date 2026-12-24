@@ -6959,6 +6959,132 @@
  "rules": ["carmine"]
 },
 {
+ "name": "EN polysorbate 80 (E433, issue #51)",
+ "ingredients": "water, polysorbate 80, sugar",
+ "expect": "doubtful",
+ "found": ["polysorbate"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN polysorbates plural (issue #51)",
+ "ingredients": "polysorbates",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E432 (issue #51)",
+ "ingredients": "E432",
+ "expect": "doubtful",
+ "found": ["e432"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E433 (issue #51)",
+ "ingredients": "E433",
+ "expect": "doubtful",
+ "found": ["e433"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E434 (issue #51)",
+ "ingredients": "E434",
+ "expect": "doubtful",
+ "found": ["e434"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E435 (issue #51)",
+ "ingredients": "E435",
+ "expect": "doubtful",
+ "found": ["e435"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E436 (issue #51)",
+ "ingredients": "E436",
+ "expect": "doubtful",
+ "found": ["e436"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E470a anti-caking agent (issue #51)",
+ "ingredients": "anti-caking agent: E470a",
+ "expect": "doubtful",
+ "found": ["e470a"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E470b (issue #51)",
+ "ingredients": "E470b",
+ "expect": "doubtful",
+ "found": ["e470b"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN stearic acid (issue #51)",
+ "ingredients": "stearic acid",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "FR acide stéarique (issue #51)",
+ "ingredients": "acide stéarique",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "DE Stearinsäure (issue #51)",
+ "ingredients": "Stearinsäure",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN sodium stearoyl lactylate (issue #51)",
+ "ingredients": "sodium stearoyl lactylate",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN edible bone phosphate (issue #51)",
+ "ingredients": "edible bone phosphate",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "FR phosphate d'os (issue #51)",
+ "ingredients": "phosphate d'os",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "ES mono- y diglicéridos de ácidos grasos (issue #51)",
+ "ingredients": "emulsionante: mono- y diglicéridos de ácidos grasos",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "IT mono e digliceridi degli acidi grassi (issue #51)",
+ "ingredients": "mono e digliceridi degli acidi grassi",
+ "expect": "doubtful",
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E472a-f remain covered (issue #51)",
+ "ingredients": "E472a, E472b, E472c, E472d, E472e, E472f",
+ "expect": "doubtful",
+ "found": ["e472a", "e472b", "e472c", "e472d", "e472e", "e472f"]
+},
+{
+ "name": "EN E1470, E4700 and E43 do not match (issue #51)",
+ "ingredients": "E1470, E4700, E43",
+ "expect": "no_forbidden"
+},
+{
+ "name": "EN E478 has no source-backed match (issue #51)",
+ "ingredients": "E478",
+ "expect": "no_forbidden"
+},
+{
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
  "expect": "doubtful"
