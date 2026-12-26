@@ -160,6 +160,16 @@
       }
     },
     {
+      "id": "pork-yo",
+      "level": "haram",
+      "pattern": "\\belede\\b",
+      "explanation": {
+        "en": "Pork meat or fat.",
+        "fr": "Viande ou graisse de porc.",
+        "so": "Hilib ama baruur doofaar."
+      }
+    },
+    {
       "id": "pork-am",
       "level": "haram",
       "pattern": "አሳማ",
@@ -445,6 +455,16 @@
       }
     },
     {
+      "id": "alcoholic-drink-yo",
+      "level": "haram",
+      "pattern": "\\b(?:oti[ \\t]+(?:waini|lile)|ogogoro)\\b",
+      "explanation": {
+        "en": "Contains an alcoholic drink (wine, beer, spirits…) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (vin, bière, alcool fort…) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (khamri, biir, aalkolo adag…) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay."
+      }
+    },
+    {
       "id": "alcoholic-drink-am",
       "level": "haram",
       "pattern": "ወይን\\s+ጠጅ|(?:ቀይ|ነጭ)\\s+ወይን|ቢራ(?!ቢሮ)|ጠጅ|አረቄ",
@@ -521,6 +541,16 @@
         "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha.",
         "ps": "الکول.",
         "hi": "अज्ञात स्रोत का अल्कोहल (इथेनॉल) है। वाइन या खजूर से बना अल्कोहल हराम है; बाक़ी इथेनॉल की थोड़ी, नशा न करने वाली मात्रा (जैसे फ्लेवर में) पर विद्वानों में मतभेद है (हनफ़ी मसलक, MUI और MUIS इसकी अनुमति देते हैं)। स्रोत की जाँच करें।"
+      }
+    },
+    {
+      "id": "alcohol-yo",
+      "level": "doubtful",
+      "pattern": "\\boti\\b(?![ \\t]+(?:waini|lile|bia|ogogoro)\\b)",
+      "explanation": {
+        "en": "Contains alcohol (ethanol) of unstated origin. Alcohol from wine or dates is forbidden; for other ethanol in small, non-intoxicating amounts (as in flavourings), scholars differ (Hanafi school, MUI, MUIS allow it). Check the source.",
+        "fr": "Contient de l’alcool (éthanol) d’origine non précisée. L’alcool de vin ou de datte est interdit ; pour un autre éthanol en petite quantité non enivrante (comme dans les arômes), les avis divergent (école hanafite, MUI, MUIS l’autorisent). Vérifiez l’origine.",
+        "so": "Waxaa ku jira aalkolo (ethanol) aan laga sheegin halka uu ka yimid. Aalkolada laga sameeyay khamri ama timir waa xaaraan; ethanol kale oo yar oo aan sakhraamin (sida dhadhanka), culimadu way kala duwan yihiin (madh-habka Hanafi, MUI, MUIS way oggol yihiin). Hubi isha."
       }
     },
     {
@@ -1109,6 +1139,11 @@
       "id": "vinegar",
       "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|ξ[υι]δι (?:κρασιου|οινου)|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초|vinaigre de (?:xeres|champagne|riz)|vinagre de (?:jerez|vinho)|(?:sherry|champagne|jerez|xeres|jerez[- ]xeres|prosecco|riesling) vinegar|wine (?:and|or|&) (?:cider|malt|rice|spirit|balsamic|sherry|red wine|white wine) vinegar|خل\\s*(?:ال)?نب[يی]ذ|خل\\s*(?:ال)?عنب|ワイン ?ビネガー|ワイン酢|[红紅白黄黃米]酒醋|포도주 ?식초|와인 ?비[네니]거|\\bgiam ruou(?: vang)?(?![a-z])",
       "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
+    },
+    {
+      "id": "vinegar-yo",
+      "pattern": "\\boti[ \\t]+kikan\\b",
+      "why": "Yoruba \"ọtí kíkan\" (literally \"sour alcohol\") is vinegar. Only this exact phrase is cleared: ọtí alone stays doubtful."
     },
     {
       "id": "wine-vinegar-de-nl",

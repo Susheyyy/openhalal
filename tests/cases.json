@@ -9757,5 +9757,185 @@
   "rules": [
    "alcoholic-drink"
   ]
+ },
+ {
+  "name": "YO pork (ẹran ẹlẹdẹ)",
+  "ingredients": "ẹran ẹlẹdẹ",
+  "expect": "haram",
+  "found": [
+   "elede"
+  ],
+  "rules": [
+   "pork-yo"
+  ]
+ },
+ {
+  "name": "YO wine (ọtí wáìnì)",
+  "ingredients": "ọtí wáìnì",
+  "expect": "haram",
+  "found": [
+   "oti waini"
+  ],
+  "rules": [
+   "alcoholic-drink-yo"
+  ]
+ },
+ {
+  "name": "YO spirits (ọtí líle)",
+  "ingredients": "ọtí líle",
+  "expect": "haram",
+  "found": [
+   "oti lile"
+  ],
+  "rules": [
+   "alcoholic-drink-yo"
+  ]
+ },
+ {
+  "name": "YO local gin (ògógóró)",
+  "ingredients": "ògógóró",
+  "expect": "haram",
+  "found": [
+   "ogogoro"
+  ],
+  "rules": [
+   "alcoholic-drink-yo"
+  ]
+ },
+ {
+  "name": "YO alcohol in a list (ọtí)",
+  "ingredients": "omi, ṣúgà, ọtí",
+  "expect": "doubtful",
+  "found": [
+   "oti"
+  ],
+  "rules": [
+   "alcohol-yo"
+  ]
+ },
+ {
+  "name": "YO ọtí kíkan is vinegar",
+  "ingredients": "omi, ọtí kíkan, iyọ̀",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "YO beer gives one reason (ọtí bíà)",
+  "ingredients": "ọtí bíà",
+  "expect": "haram",
+  "found": [
+   "bia"
+  ],
+  "rules": [
+   "alcoholic-drink"
+  ]
+ },
+ {
+  "name": "YO local gin with ọtí gives one reason (ọtí ògógóró)",
+  "ingredients": "ọtí ògógóró",
+  "expect": "haram",
+  "found": [
+   "ogogoro"
+  ],
+  "rules": [
+   "alcoholic-drink-yo"
+  ]
+ },
+ {
+  "name": "YO lard in a list (ọ̀rá ẹlẹdẹ)",
+  "ingredients": "ìyẹ̀fun, ṣúgà, ọ̀rá ẹlẹdẹ, iyọ̀",
+  "expect": "haram",
+  "found": [
+   "elede"
+  ],
+  "rules": [
+   "pork-yo"
+  ]
+ },
+ {
+  "name": "YO pork in capitals",
+  "ingredients": "ẸRAN ẸLẸDẸ",
+  "expect": "haram",
+  "found": [
+   "elede"
+  ],
+  "rules": [
+   "pork-yo"
+  ]
+ },
+ {
+  "name": "YO gelatin (jẹlatin)",
+  "ingredients": "jẹlatin",
+  "expect": "doubtful",
+  "found": [
+   "jelatin"
+  ],
+  "rules": [
+   "gelatin"
+  ]
+ },
+ {
+  "name": "YO ọtí kíkan does not hide pork",
+  "ingredients": "ọtí kíkan, ẹran ẹlẹdẹ",
+  "expect": "haram",
+  "found": [
+   "elede"
+  ],
+  "rules": [
+   "pork-yo"
+  ]
+ },
+ {
+  "name": "YO ọtí kíkan does not hide wine",
+  "ingredients": "ọtí kíkan, ọtí wáìnì",
+  "expect": "haram",
+  "found": [
+   "oti waini"
+  ],
+  "rules": [
+   "alcoholic-drink-yo"
+  ]
+ },
+ {
+  "name": "YO ọtí kíkan does not hide another ọtí",
+  "ingredients": "ọtí kíkan, ọtí",
+  "expect": "doubtful",
+  "found": [
+   "oti"
+  ],
+  "rules": [
+   "alcohol-yo"
+  ]
+ },
+ {
+  "name": "YO vinegar exception does not cross a comma",
+  "ingredients": "ọtí, kíkan",
+  "expect": "doubtful",
+  "found": [
+   "oti"
+  ],
+  "rules": [
+   "alcohol-yo"
+  ]
+ },
+ {
+  "name": "YO vinegar exception does not cross a line break",
+  "ingredients": "ọtí\nkíkan",
+  "expect": "doubtful",
+  "found": [
+   "oti"
+  ],
+  "rules": [
+   "alcohol-yo"
+  ]
+ },
+ {
+  "name": "YO ọtí does not match inside roti",
+  "ingredients": "roti",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR ail rôti is not ọtí (3335880007267)",
+  "ingredients": "Ingredients tomates* 76,6% (pulpe au jus*, coulis*, cubes*), huile d'olive* vierge extra extraite à froid, carottes*, oignons*, ail rôti* 3%, ail* 1%, fenouil , sel de mer, semoule d'ail grillé* 0,5%, jus de citron* concentré.",
+  "expect": "no_forbidden"
  }
 ]
