@@ -21,6 +21,7 @@ jobs:
       - run: python -m unittest scripts/test_validate_rules.py
       - run: cd python && python -m pytest -q tests
       - run: python -m pytest -q server/tests
+      - run: python -m pytest -q bots/telegram/tests
       - run: python scripts/audit_patterns.py
         if: matrix.python == '3.13'
   js:

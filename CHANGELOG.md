@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Telegram bot in `bots/telegram/` (issue #34): send a barcode, get the verdict and the words found in English or French, standard library only, with the token read from an environment variable and nothing stored about users, thanks to @AnandPandey.
 - Hindi: *without X* and *contains no X* also clear meat, blood, rennet and carmine (मांस रहित, बिना मांस के, मांस के बिना, इसमें मांस नहीं है), and माँस, गौमांस, chicken (चिकन), mutton (मटन) and beef (बीफ) are found. Boneless meat (हड्डी के बिना मांस), alcohol without sugar, *not halal meat*, *no other meat* and *not an alcohol-free drink* keep their word; the spice mixes चिकन मसाला and मटन मसाला stay clean (issue #164), thanks to @Anushri488 (#165).
 - Swift package in `swift/` for iOS and macOS apps (issue #23), thanks to @anjalimishra-0007 (#163).
 - Greek wine in capitals (*ΟΙΝΟΣ*) is found on every platform. The Dart port missed it, because Dart does not write the final sigma (ς) when it lower-cases a word. Found while reviewing the Swift port (#163).
