@@ -57,3 +57,14 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/sync.py
       - run: cd swift && swift test
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python scripts/sync.py
+      - run: rustup update stable && rustup default stable
+      - run: cargo test --manifest-path rust/Cargo.toml
+      - run: cargo clippy --manifest-path rust/Cargo.toml --all-targets

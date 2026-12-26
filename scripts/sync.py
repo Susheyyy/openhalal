@@ -13,6 +13,7 @@ for dest in (
     "dart/rules.json",
     "swift/Sources/OpenHalal/Resources/rules.json",
     "extension/rules.json",
+    "rust/rules.json",
 ):
     Path(ROOT / dest).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "data/rules.json", ROOT / dest)
