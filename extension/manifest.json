@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "OpenHalal Ingredient Checker",
+  "version": "0.1.0",
+  "description": "Check selected ingredient lists locally with OpenHalal. Zero tracking, no external network calls.",
+  "permissions": [
+    "contextMenus",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Check with OpenHalal",
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "openhalal@example.org",
+      "strict_min_version": "109.0"
+    }
+  }
+}

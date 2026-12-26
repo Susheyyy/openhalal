@@ -20,4 +20,6 @@ kotlin/build/
 kotlin/.kotlin/
 swift/.build/
 swift/Sources/OpenHalal/Resources/rules.json
+extension/engine.js
+extension/rules.json
 

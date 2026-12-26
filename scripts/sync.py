@@ -12,10 +12,12 @@ for dest in (
     "web/rules.json",
     "dart/rules.json",
     "swift/Sources/OpenHalal/Resources/rules.json",
+    "extension/rules.json",
 ):
     Path(ROOT / dest).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "data/rules.json", ROOT / dest)
 shutil.copyfile(ROOT / "js/engine.js", ROOT / "web/engine.js")
+shutil.copyfile(ROOT / "js/engine.js", ROOT / "extension/engine.js")
 shutil.copyfile(ROOT / "README.md", ROOT / "python/README.md")
 shutil.copyfile(ROOT / "README.md", ROOT / "js/README.md")
 print("synced")

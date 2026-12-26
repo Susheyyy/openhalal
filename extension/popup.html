@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenHalal Ingredient Checker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    body {
+      width: 350px;
+      margin: 0;
+      padding: 14px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    h1 {
+      font-size: 16px;
+      margin: 0 0 10px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 82px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #94a3b8;
+      font: inherit;
+      resize: vertical;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    button {
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid #64748b;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 600;
+    }
+    #check-btn {
+      background: #0f766e;
+      color: #ffffff;
+      border-color: #0f766e;
+    }
+    #result {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+    }
+    #result[hidden] {
+      display: none;
+    }
+    .verdict {
+      font-weight: 700;
+      font-size: 15px;
+      margin: 0 0 6px;
+    }
+    .verdict-haram { color: #b91c1c; }
+    .verdict-doubtful { color: #b45309; }
+    .verdict-no_forbidden,
+    .verdict-halal_certified { color: #047857; }
+    .verdict-unknown { color: #475569; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .meta {
+      margin: 10px 0 0;
+      font-size: 11px;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <h1>OpenHalal</h1>
+  <label for="ingredients">Selected or pasted ingredients</label>
+  <textarea id="ingredients" placeholder="Select text on any page and right-click &ldquo;Check with OpenHalal&rdquo;, or paste ingredients here."></textarea>
+  <div class="actions">
+    <button id="check-btn" type="button">Check</button>
+    <button id="clear-btn" type="button">Clear</button>
+  </div>
+  <div id="result" role="status" aria-live="polite" hidden>
+    <p id="verdict" class="verdict"></p>
+    <ul id="reasons"></ul>
+  </div>
+  <p class="meta">Runs 100% locally in your browser. No tracking or external requests.</p>
+  <script src="engine.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
