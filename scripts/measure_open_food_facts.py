@@ -10,7 +10,18 @@ import time
 from collections import Counter, defaultdict
 from contextlib import nullcontext
 from pathlib import Path
+sys.path.insert(
+    0,
+    str(Path(__file__).resolve().parents[1] / "python"),
+)
 
+_max_field_size = sys.maxsize
+while True:
+    try:
+        csv.field_size_limit(_max_field_size)
+        break
+    except OverflowError:
+        _max_field_size //= 10
 from openhalal import RULES, VERDICTS, check
 
 
@@ -71,7 +82,11 @@ def analyze_export(path, limit=None, flagged_output=None):
     )
 
     with open_export(path) as file, output_context as flagged_file:
-        reader = csv.DictReader(file, delimiter="\t")
+        reader = csv.DictReader(
+    file,
+    delimiter="\t",
+    quoting=csv.QUOTE_NONE,
+)
 
         required_columns = {
             "code",
