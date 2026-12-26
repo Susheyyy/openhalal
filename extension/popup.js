@@ -39,7 +39,9 @@
       li.textContent =
         outcome.verdict === "unknown"
           ? "Paste or select an ingredient list to screen it."
-          : "No flagged terms matched the current rule set.";
+          : outcome.verdict === "halal_certified"
+            ? "The product carries a halal certification label."
+            : "Not certified: this only means nothing on the list is forbidden or doubtful.";
       reasonsEl.appendChild(li);
       return;
     }

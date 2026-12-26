@@ -73,7 +73,7 @@ final RegExp _lineHyphen = RegExp(
 );
 
 final RegExp _namedCode = RegExp(
-  r'(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])',
+  r'(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-8]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])',
   unicode: true,
 );
 final RegExp _namedE471 = RegExp(

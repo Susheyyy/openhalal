@@ -151,7 +151,7 @@ const MIXED: &str = r###"[a-zа-яёіјѕ]+"###;
 const INVISIBLE: &str = r###"[\u{00ad}\u{180e}\u{200b}-\u{200f}\u{202a}-\u{202e}\u{2060}-\u{2064}\u{2066}-\u{2069}\u{feff}]"###;
 const LINE_HYPHEN: &str = r###"(?<=[a-z\u{00df}-\u{024f}\u{0370}-\u{03ff}\u{0400}-\u{04ff}])[-\u{00ad}][ \t]*(?:\r?\n[ \t]*)+(?=[a-z\u{00df}-\u{024f}\u{0370}-\u{03ff}\u{0400}-\u{04ff}])"###;
 const GELATIN_WORD: &str = r###"gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیلاتین|জেলাটিন|जिलेट[िी]न"###;
-const NAMED_CODE: &str = r###"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])"###;
+const NAMED_CODE: &str = r###"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-8]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])"###;
 const NAMED_E471: &str = r###"(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]"###;
 const BLANK: &str = r###"[\s\x1c-\x1f\x85\u{00ad}\u{180e}\u{200b}-\u{200f}\u{202a}-\u{202e}\u{2060}-\u{2064}\u{2066}-\u{2069}\u{feff}]"###;
 

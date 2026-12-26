@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Rust crate in `rust/` (issue #57), checked against the same `tests/cases.json` in CI, thanks to @Nandaninaulaa (#142).
+- Browser extension in `extension/` for Chrome and Firefox (issue #20): select an ingredient list on any page and choose *Check with OpenHalal*; no network call, no tracking, thanks to @anjalimishra-0007 (#169).
+- Every rule now has a Hindi explanation (issue #5), thanks to @Anushri488 (#167).
+- Yoruba: pork (*ẹlẹdẹ*), wine, spirits and *ọtí* (alcohol) are found; *ọtí kíkan* (vinegar) stays clean (issue #70), thanks to @valentaire (#168).
+- The EU specifications of the polysorbates (E432 to E436) and of E470a/b are quoted in SOURCES.md, with a test for each code and name (issue #51), thanks to @saptarsijana8 (#166). E478, made from fats or oils of unstated origin, is now doubtful too.
+- `scripts/compare_engines.py` runs the Python and JavaScript engines on the same lists and reports any difference; it takes extra lists with `--inputs` and runs in CI (issue #127), thanks to @Susheyyy (#170).
 - Telegram bot in `bots/telegram/` (issue #34): send a barcode, get the verdict and the words found in English or French, standard library only, with the token read from an environment variable and nothing stored about users, thanks to @AnandPandey.
 - Hindi: *without X* and *contains no X* also clear meat, blood, rennet and carmine (मांस रहित, बिना मांस के, मांस के बिना, इसमें मांस नहीं है), and माँस, गौमांस, chicken (चिकन), mutton (मटन) and beef (बीफ) are found. Boneless meat (हड्डी के बिना मांस), alcohol without sugar, *not halal meat*, *no other meat* and *not an alcohol-free drink* keep their word; the spice mixes चिकन मसाला and मटन मसाला stay clean (issue #164), thanks to @Anushri488 (#165).
 - Swift package in `swift/` for iOS and macOS apps (issue #23), thanks to @anjalimishra-0007 (#163).

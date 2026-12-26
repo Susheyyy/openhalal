@@ -39,7 +39,7 @@ OpenHalal is the opposite:
 | `unknown` | No ingredient list. |
 
 - **Multilingual.** English, French, German, Dutch, Turkish, Spanish, Italian, Arabic, Somali and Bengali. Wine vinegar, alcohol-free, sugar alcohols, cocoa butter, fish gelatin and porcini mushrooms are handled as the false alarms they are.
-- **Same answer everywhere.** Python, JavaScript, [Dart](dart/README.md), [Kotlin](kotlin/README.md) and [Swift](swift/README.md) read the same rules and pass the same [test cases](tests/cases.json).
+- **Same answer everywhere.** Python, JavaScript, [Dart](dart/README.md), [Kotlin](kotlin/README.md), [Swift](swift/README.md) and [Rust](rust/README.md) read the same rules and pass the same [test cases](tests/cases.json).
 
 ## Install
 
@@ -205,9 +205,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 
 **Developer?** Bring the same rules and tests to another platform:
 [Go](https://github.com/sTUNTOW/openhalal/issues/32) ·
-[PHP / WooCommerce](https://github.com/sTUNTOW/openhalal/issues/33) ·
-[Browser extension](https://github.com/sTUNTOW/openhalal/issues/20) ·
-[Telegram bot](https://github.com/sTUNTOW/openhalal/issues/34)
+[PHP / WooCommerce](https://github.com/sTUNTOW/openhalal/issues/33)
+
+**Ready to use:** a [browser extension](extension/README.md) for Chrome and Firefox, a [Telegram bot](bots/telegram/README.md) and an [HTTP API](server/README.md).
 
 **No code at all?** [Report a product it gets wrong](https://github.com/sTUNTOW/openhalal/issues/new?template=wrong-verdict.yml): every real false alarm becomes a test case.
 

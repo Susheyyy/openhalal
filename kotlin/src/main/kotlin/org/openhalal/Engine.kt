@@ -240,7 +240,7 @@ internal class Engine(private val rules: Rules) {
             Pattern.compile("^(malz|ingwer|gember)_bier$") to "$1bier",
         )
         private val NAMED_CODE = Pattern.compile(
-            "(?<![a-z0-9])(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])",
+            "(?<![a-z0-9])(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}(472[a-f]|47[1-8]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])",
         )
         private val NAMED_E471 = Pattern.compile(
             "(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]",

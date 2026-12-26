@@ -37,7 +37,7 @@ OpenHalal reports facts found on the label and classifies them the way most scho
 | E470a | “salts of fatty acids occurring in food oils and fats”, obtained “either from edible fats and oils or from distilled food fatty acids” |
 | E470b | “salts of fatty acids occurring in foods oils and fats”, obtained “either from edible fats and oils or from distilled food fatty acids” |
 
-These specifications do not establish the origin of a particular batch; they leave the source unstated, so these labels are treated as doubtful. E478 is not listed in the Annex to Regulation (EU) No 231/2012 and is therefore not included without an EU specification line supporting it.
+These specifications do not establish the origin of a particular batch; they leave the source unstated, so these labels are treated as doubtful. E478 is not in the Annex to Regulation (EU) No 231/2012, so EU packs should not show it. It is doubtful too: the US specification ([21 CFR 172.850](https://www.ecfr.gov/current/title-21/section-172.850)) makes it by “reacting edible fats or oils with propylene glycol”, again without naming the fat.
 
 ## Wanted: review by scholars and certifiers
 

@@ -63,7 +63,7 @@ _GELATIN_WORD = re.compile("gelatin|j[ae]latii?n|جيلاتين|젤라틴|جیل
 # ingredient tags with the same code would otherwise flag it again, so they are not added. The JavaScript
 # engine uses the same two patterns. Both only match what the animal-origin-additive rule itself flags in the
 # text, so a tag is never dropped for a wording the text rule would miss ("mono og diglycerider").
-_NAMED_CODE = re.compile(r"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-7]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])")
+_NAMED_CODE = re.compile(r"(?<![a-z0-9])(?:e|ins(?: no\.?)?)[ .\-–]{0,2}(472[a-f]|47[1-8]|48[1-3]|49[1-5]|57[02])(?![0-9a-z])")
 _NAMED_E471 = re.compile(r"(?<![a-z0-9_])mono[- ]*(?:(?:et|and|und|en|y|e|ve|ja|og|och|a|es|i|or|&)[- ]*)?di-?gl[iy][cs]eri[dt]")
 
 

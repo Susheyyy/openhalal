@@ -7080,9 +7080,29 @@
  "expect": "no_forbidden"
 },
 {
- "name": "EN E478 has no source-backed match (issue #51)",
- "ingredients": "E478",
+ "name": "EN E478 (lactylated fatty acid esters, 21 CFR 172.850)",
+ "ingredients": "sugar, E478",
+ "expect": "doubtful",
+ "found": ["e478"],
+ "rules": ["animal-origin-additive"]
+},
+{
+ "name": "EN E478 of vegetable origin",
+ "ingredients": "sugar, emulsifier E478 (vegetable)",
+ "additives": ["en:e478"],
  "expect": "no_forbidden"
+},
+{
+ "name": "EN E4780 and E47 do not match",
+ "ingredients": "E4780, E47",
+ "expect": "no_forbidden"
+},
+{
+ "name": "YO spirits with a hyphen (ọtí-líle)",
+ "ingredients": "omi, ọtí-líle",
+ "expect": "haram",
+ "found": ["oti-lile"],
+ "rules": ["alcoholic-drink-yo"]
 },
 {
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
